@@ -1,0 +1,9 @@
+Order_ID,Product,Category,Sales,Quantity,City
+101,Laptop,Electronics,50000,2,Mumbai
+102,Mobile,Electronics,20000,3,Pune
+103,Chair,Furniture,5000,4,Delhi
+104,Table,Furniture,8000,2,Mumbai
+105,Headphones,Electronics,3000,5,Pune
+106,Desk,Furniture,10000,1,Delhi
+107,Keyboard,Electronics,2000,4,Mumbai
+108,Mouse,Electronics,1000,6,Pune
